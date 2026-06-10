@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/jsaydullayev"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/jsaydullayev"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:jsaydullayev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://t.me/jsaydullayevv"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/jahongir-saydullayev-4122182b9/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:saydullayev.jahongir7170@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
@@ -42,27 +42,15 @@
 
 ## 🚀 Featured Projects
 
-### 🔹 [Chat-Project](https://github.com/jsaydullayev/Chat-Project) — Real-time chat application
-**Tech:** C# · ASP.NET Core · SignalR · PostgreSQL
-**Key challenge:** Implementing real-time bidirectional messaging at scale using SignalR with group-based room support.
+### 🔹 [MarketSystemNavoi](https://github.com/jsaydullayev/MarketSystemNavoi) — Market Management Platform
+**Tech:** C# · ASP.NET Core · Clean Architecture · PostgreSQL · Docker · CI/CD
+**Key challenge:** Built a full-stack market management system with RBAC permission system, pre-aggregated dashboard analytics, and production-grade deployment via GitHub Actions (15 deployments).
 
 ---
 
-### 🔹 [GoTaxi](https://github.com/jsaydullayev/GoTaxi) — Taxi booking backend service
-**Tech:** C# · .NET · REST API · Clean Architecture
-**Key challenge:** Designing a modular, maintainable backend with Clean Architecture principles separating domain logic from infrastructure.
-
----
-
-### 🔹 [TaskManager.API](https://github.com/jsaydullayev/TaskManager.API) — RESTful Task Management API
-**Tech:** C# · ASP.NET Core · Entity Framework Core · PostgreSQL
-**Key challenge:** Building a fully RESTful CRUD API with proper validation, error handling, and repository pattern.
-
----
-
-### 🔹 [EmsProject](https://github.com/jsaydullayev/EmsProject) — Employee Management System
-**Tech:** C# · ASP.NET Core · SQL Server
-**Key challenge:** Modeling complex HR domain entities and relationships with EF Core migrations.
+### 🔹 [AliwayCargoBot](https://github.com/jsaydullayev/AliwayCargoBot) — Cargo Tracking Telegram Bot
+**Tech:** Python · Telegram Bot API · PostgreSQL · Docker · i18n
+**Key challenge:** Developed a multi-language Telegram bot for cargo tracking with 3-category trade group system, automated statistics, and containerized deployment.
 
 ---
 
