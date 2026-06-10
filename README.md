@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Joe (Jasur) 👋</h1>
+<h1 align="center">Hi there, I'm Joe (Jaxongir) 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&vCenter=true&width=500&lines=.NET+Developer;C%23+%26+ASP.NET+Core+Enthusiast;Backend+Systems+%26+API+Builder;Always+Learning+New+Things" alt="Typing SVG" />
