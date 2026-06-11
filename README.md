@@ -48,7 +48,7 @@
 
 ---
 
-### 🔹 [AliwayCargoBot](https://github.com/jsaydullayev/AliwayCargoBot) — Cargo Tracking Telegram Bot
+### 🔹 [Karavanexpress](https://github.com/jsaydullayev/Karavanexpress) — Cargo Tracking Telegram Bot
 **Tech:** Python · Telegram Bot API · PostgreSQL · Docker · i18n
 **Key challenge:** Developed a multi-language Telegram bot for cargo tracking with 3-category trade group system, automated statistics, and containerized deployment.
 
